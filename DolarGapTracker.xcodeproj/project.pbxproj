@@ -6,14 +6,67 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		F69C14F72FCF911C00753CDA /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F69C14F62FCF911C00753CDA /* WidgetKit.framework */; };
+		F69C14F92FCF911C00753CDA /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F69C14F82FCF911C00753CDA /* SwiftUI.framework */; };
+		F69C15082FCF911E00753CDA /* DolarWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = F69C14F42FCF911B00753CDA /* DolarWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		F69C150F2FCFA1A800753CDA /* AppConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = F69C150E2FCFA1A800753CDA /* AppConfig.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F69C15062FCF911E00753CDA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F69C14D42FCF905A00753CDA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F69C14F32FCF911B00753CDA;
+			remoteInfo = DolarWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		F69C15092FCF911E00753CDA /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				F69C15082FCF911E00753CDA /* DolarWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
 		F69C14DC2FCF905A00753CDA /* DolarGapTracker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DolarGapTracker.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F69C14F42FCF911B00753CDA /* DolarWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = DolarWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		F69C14F62FCF911C00753CDA /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		F69C14F82FCF911C00753CDA /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		F69C150E2FCFA1A800753CDA /* AppConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfig.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		F69C150C2FCF911E00753CDA /* Exceptions for "DolarWidget" folder in "DolarWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = F69C14F32FCF911B00753CDA /* DolarWidgetExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		F69C14DE2FCF905A00753CDA /* DolarGapTracker */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = DolarGapTracker;
+			sourceTree = "<group>";
+		};
+		F69C14FA2FCF911C00753CDA /* DolarWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				F69C150C2FCF911E00753CDA /* Exceptions for "DolarWidget" folder in "DolarWidgetExtension" target */,
+			);
+			path = DolarWidget;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -26,6 +79,15 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		F69C14F12FCF911B00753CDA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F69C14F92FCF911C00753CDA /* SwiftUI.framework in Frameworks */,
+				F69C14F72FCF911C00753CDA /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -33,7 +95,10 @@
 			isa = PBXGroup;
 			children = (
 				F69C14DE2FCF905A00753CDA /* DolarGapTracker */,
+				F69C14FA2FCF911C00753CDA /* DolarWidget */,
+				F69C14F52FCF911C00753CDA /* Frameworks */,
 				F69C14DD2FCF905A00753CDA /* Products */,
+				F69C150E2FCFA1A800753CDA /* AppConfig.swift */,
 			);
 			sourceTree = "<group>";
 		};
@@ -41,8 +106,18 @@
 			isa = PBXGroup;
 			children = (
 				F69C14DC2FCF905A00753CDA /* DolarGapTracker.app */,
+				F69C14F42FCF911B00753CDA /* DolarWidgetExtension.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		F69C14F52FCF911C00753CDA /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				F69C14F62FCF911C00753CDA /* WidgetKit.framework */,
+				F69C14F82FCF911C00753CDA /* SwiftUI.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -55,10 +130,12 @@
 				F69C14D82FCF905A00753CDA /* Sources */,
 				F69C14D92FCF905A00753CDA /* Frameworks */,
 				F69C14DA2FCF905A00753CDA /* Resources */,
+				F69C15092FCF911E00753CDA /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				F69C15072FCF911E00753CDA /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				F69C14DE2FCF905A00753CDA /* DolarGapTracker */,
@@ -69,6 +146,28 @@
 			productName = DolarGapTracker;
 			productReference = F69C14DC2FCF905A00753CDA /* DolarGapTracker.app */;
 			productType = "com.apple.product-type.application";
+		};
+		F69C14F32FCF911B00753CDA /* DolarWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F69C150D2FCF911E00753CDA /* Build configuration list for PBXNativeTarget "DolarWidgetExtension" */;
+			buildPhases = (
+				F69C14F02FCF911B00753CDA /* Sources */,
+				F69C14F12FCF911B00753CDA /* Frameworks */,
+				F69C14F22FCF911B00753CDA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				F69C14FA2FCF911C00753CDA /* DolarWidget */,
+			);
+			name = DolarWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = DolarWidgetExtension;
+			productReference = F69C14F42FCF911B00753CDA /* DolarWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -81,6 +180,9 @@
 				LastUpgradeCheck = 2650;
 				TargetAttributes = {
 					F69C14DB2FCF905A00753CDA = {
+						CreatedOnToolsVersion = 26.5;
+					};
+					F69C14F32FCF911B00753CDA = {
 						CreatedOnToolsVersion = 26.5;
 					};
 				};
@@ -100,12 +202,20 @@
 			projectRoot = "";
 			targets = (
 				F69C14DB2FCF905A00753CDA /* DolarGapTracker */,
+				F69C14F32FCF911B00753CDA /* DolarWidgetExtension */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		F69C14DA2FCF905A00753CDA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F69C14F22FCF911B00753CDA /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -119,10 +229,26 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				F69C150F2FCFA1A800753CDA /* AppConfig.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F69C14F02FCF911B00753CDA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F69C15072FCF911E00753CDA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F69C14F32FCF911B00753CDA /* DolarWidgetExtension */;
+			targetProxy = F69C15062FCF911E00753CDA /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		F69C14E52FCF905C00753CDA /* Debug */ = {
@@ -251,6 +377,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QF2562DT5T;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -282,6 +409,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QF2562DT5T;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -306,6 +434,66 @@
 			};
 			name = Release;
 		};
+		F69C150A2FCF911E00753CDA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QF2562DT5T;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = DolarWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = DolarWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = tbownt.DolarGapTracker.DolarWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F69C150B2FCF911E00753CDA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QF2562DT5T;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = DolarWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = DolarWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = tbownt.DolarGapTracker.DolarWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -323,6 +511,15 @@
 			buildConfigurations = (
 				F69C14E82FCF905C00753CDA /* Debug */,
 				F69C14E92FCF905C00753CDA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F69C150D2FCF911E00753CDA /* Build configuration list for PBXNativeTarget "DolarWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F69C150A2FCF911E00753CDA /* Debug */,
+				F69C150B2FCF911E00753CDA /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
